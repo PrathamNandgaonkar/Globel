@@ -1,0 +1,449 @@
+/* Master wrapper */
+.pageWrapper {
+  background-color: var(--color-bg-light);
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.heroSection {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
+  z-index: 1;
+}
+
+.heroContainer {
+  position: relative;
+  z-index: 2;
+}
+
+.heroContent {
+  max-width: 500px;
+  color: white;
+  padding-bottom: 80px; /* Space for overlapping cards */
+}
+
+.spotlightTag {
+  display: inline-block;
+  background: #E8D3BA;
+  color: #7A5326;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  margin-bottom: 24px;
+}
+
+.heroContent .title {
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.tagline {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Overlap Cards Area */
+.overlapSection {
+  position: relative;
+  margin-top: -120px; /* Pull it up over the hero */
+  z-index: 10;
+  padding-bottom: 80px;
+}
+
+.overlapGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+}
+
+.overlapCard {
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card 1: Glance */
+.glanceCard {
+  background: white;
+}
+
+.glanceTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 12px;
+}
+
+.glanceText {
+  color: #5A6A7E;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.glanceTags {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.glanceTag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #F4F4F4;
+  color: #333333;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.tagIcon {
+  color: #A87122;
+}
+
+/* Card 2: Ranking */
+.rankingCard {
+  background: var(--color-soft-blue);
+  color: white;
+  justify-content: space-between;
+}
+
+.rankingIconTop {
+  align-self: flex-end;
+  opacity: 0.9;
+}
+
+.num {
+  font-size: 3rem;
+  font-weight: 700;
+  display: block;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.rankingCard .label {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Card 3: Highlight */
+.highlightCard {
+  background: var(--color-sage-green);
+  color: #4A4A4A;
+  justify-content: space-between;
+}
+
+.highlightIconTop {
+  align-self: flex-end;
+  color: #7A5326;
+}
+
+.highlightBody .title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: block;
+  color: #1A1A1A;
+  margin-bottom: 4px;
+}
+
+.highlightBody .label {
+  font-size: 0.95rem;
+  color: #5A6A7E;
+}
+
+/* Sections Base */
+.pathwaySection, .lifestyleSection {
+  padding: 60px 0;
+}
+
+.sectionHeader {
+  margin-bottom: 48px;
+  max-width: 600px;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 16px;
+}
+
+.sectionSubtext {
+  font-size: 1.05rem;
+  color: #5A6A7E;
+  line-height: 1.6;
+}
+
+/* Pathway Grid */
+.pathwayGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pathCard {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  border: 1px solid #E5E7EB;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.popularBadge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-accent-brown);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: var(--radius-full);
+}
+
+.pathCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.iconWrapper {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconWrapper0 { background: #E6F0F6; color: var(--color-accent-blue); }
+.iconWrapper1 { background: #FAEDDF; color: var(--color-accent-brown); }
+.iconWrapper2 { background: #F1F5F9; color: #475569; }
+
+.pathCardName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 4px 0;
+}
+
+.pathCardSubtitle {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #A87122; /* Generic distinct color */
+}
+
+.pathCardDesc {
+  color: #5A6A7E;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.pathCardPoints {
+  list-style: none;
+  padding: 0; margin: 0 0 32px 0;
+  flex-grow: 1;
+}
+
+.pathCardPoints li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #333333;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.checkNormal { color: var(--color-accent-blue); }
+.checkPopular { color: var(--color-accent-brown); }
+
+.pathBtn {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnNormal {
+  background: #E5E7EB;
+  color: #4B5563;
+}
+.btnNormal:hover { background: #D1D5DB; }
+
+.btnPopular {
+  background: var(--color-accent-brown);
+  color: white;
+}
+.btnPopular:hover { background: #8E5E1C; }
+
+/* Lifestyle Table */
+.lifestyleGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.expenseTable {
+  margin-top: 32px;
+  background: #F9FAFB;
+  border-radius: var(--radius-md);
+  padding: 16px 0;
+}
+
+.tableHead {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 24px 16px 24px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #6B7280;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.tableRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #E5E7EB;
+}
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.colCategory {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.expenseIcon {
+  color: #64748B;
+}
+
+.colCost {
+  font-weight: 700;
+  color: #A87122;
+  font-size: 0.95rem;
+}
+
+.lifestyleImg {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+/* CTA Footer */
+.ctaSection {
+  background: #343E48; /* Slate Dark Grey */
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.ctaContent {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ctaIcon {
+  color: #709CB8;
+  margin-bottom: 24px;
+}
+
+.ctaTitle {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.ctaSub {
+  font-size: 1.1rem;
+  color: #A0B2C4;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.ctaBtnPrimary {
+  background: var(--color-soft-blue);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.ctaBtnPrimary:hover {
+  background: #5A839E;
+}
+
+.ctaBtnSecondary {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 14px 28px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.ctaBtnSecondary:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+@media (max-width: 1024px) {
+  .overlapGrid { grid-template-columns: 1fr; }
+  .pathwayGrid { grid-template-columns: 1fr; }
+  .lifestyleGrid { grid-template-columns: 1fr; }
+  .ctaButtons { flex-direction: column; width: 100%; }
+}
